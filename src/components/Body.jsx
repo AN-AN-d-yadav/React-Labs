@@ -1,7 +1,8 @@
 import React from 'react'
 import Sidebar from './Sidebar'
 
-function Body() {
+function Body(props) {
+  
   return (
     <div>
       <div className="row">

@@ -1,5 +1,25 @@
-.container-fluid
-{
-    height: 100vh;
-    /* background-color: blue; */
+
+
+/* #root{
+    height: 100%;
+    width: 100%;
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+} */
+
+.img-container{
+    height: 150px;
+    width: 150px;
+}
+
+.image{
+    height: 150px ;
+    width: 150px;
+}
+
+.card{
+    box-shadow: -7px -7px 7px rgb(50, 50, 50);
 }
